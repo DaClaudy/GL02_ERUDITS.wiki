@@ -4,8 +4,7 @@ Welcome to the GL02_ERUDITS wiki!
 
 2. Guide d'utilisateur et guide du développeur
 
-   2.1. Guide d'utilisateur
-Les 
+   2.1. Guide d'utilisateur 
 
    2.2. Guide du développeur
 
